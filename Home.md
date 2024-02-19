@@ -38,5 +38,8 @@
 
 Turn on monitor mode of wifi card using this command `sudo airmon-ng start wlan0`.
 
+![image](https://github.com/ddeepika42/CYBERLAB_5/assets/59677495/2d3dec4b-b222-4b0f-8193-6dc08e050c18)
+
+
 
 
